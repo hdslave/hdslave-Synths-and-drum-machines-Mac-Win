@@ -1,5 +1,7 @@
 # hdslave desktop plug-ins
 
+> **Work in progress.**
+
 Select a macOS or Windows panel to open its project and see the desktop and MPC interfaces.
 
 ## Synthesizers
