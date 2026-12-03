@@ -4,7 +4,7 @@
 git clone --recurse-submodules https://github.com/hdslave/hdslave-Synths-and-drum-machines-Mac-Win.git
 ```
 
-Run the commands below from the cloned repository. The suite pins Slink 0.9.14. For Slink 0.9.21 on Apple Silicon, Intel Mac or Windows x64, use the [tagged desktop build instructions](https://github.com/hdslave/hdslave-Slink-Synth/tree/v0.9.21/mac-clap) or the [CLAP and VST3 downloads and checksums](https://github.com/hdslave/hdslave-Slink-Synth/releases/tag/v0.9.21).
+Run the commands below from the cloned repository. The suite pins Slink 0.9.21 for Apple Silicon, Intel Mac and Windows x64. For a standalone build, see the [tagged desktop build instructions](https://github.com/hdslave/hdslave-Slink-Synth/tree/v0.9.21/mac-clap) or the [CLAP and VST3 downloads and checksums](https://github.com/hdslave/hdslave-Slink-Synth/releases/tag/v0.9.21).
 
 ## macOS (Apple Silicon / Intel)
 
