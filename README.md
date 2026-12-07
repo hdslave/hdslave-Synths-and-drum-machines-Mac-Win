@@ -4,6 +4,8 @@
 
 Select a macOS or Windows panel to open its project and see the desktop and MPC interfaces.
 
+Annotated desktop control guides are available for [Slink](https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/slink-desktop-control-map.webp) and [Reverie](https://github.com/hdslave/hdslave-Reverie-Synth/blob/main/docs/control-guides/desktop/README.md).
+
 ## Synthesizers
 
 <table>
@@ -13,8 +15,8 @@ Select a macOS or Windows panel to open its project and see the desktop and MPC 
       <a href="https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.14/Reverie-0.3.14-macOS-universal.zip">macOS 0.3.14 (universal)</a> · <a href="https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.14/Reverie-0.3.14-Windows-x64.zip">Windows 0.3.14 (x64)</a>
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/hdslave/hdslave-Slink-Synth"><picture><source media="(max-width: 470px) and (max-resolution: 2dppx), (max-width: 385px) and (max-resolution: 3dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/slink-desktop-loop-425.webp"><img src="https://raw.githubusercontent.com/hdslave/hdslave-Slink-Synth/main/docs/desktop-loop.webp" alt="Slink playing a bass sequence in the Thorn Crown desktop editor" width="440"></picture><br><strong>Slink</strong></a><br>
-      <a href="https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.24/Slink-0.9.24-macOS-universal.zip">macOS 0.9.24 (universal)</a> · <a href="https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.24/Slink-0.9.24-Windows-x64.zip">Windows 0.9.24 (x64)</a> · <a href="https://github.com/hdslave/hdslave-Slink-Synth/blob/desktop-v0.9.14/mac-clap/assets/slink-desktop-playback.mp4?raw=1">Earlier desktop demo with audio</a> · <a href="https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/screen.md#silver-panel-on-mpc">MPC panel</a>
+      <a href="https://github.com/hdslave/hdslave-Slink-Synth"><img src="https://raw.githubusercontent.com/hdslave/hdslave-Slink-Synth/main/docs/slink-desktop-panel.webp" alt="Slink desktop panel with its step editor, two Perform pads and six control banks" width="440"><br><strong>Slink</strong></a><br>
+      <a href="https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.25/Slink-0.9.25-macOS-universal.zip">macOS 0.9.25 (universal)</a> · <a href="https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.25/Slink-0.9.25-Windows-x64.zip">Windows 0.9.25 (x64)</a> · <a href="https://github.com/hdslave/hdslave-Slink-Synth/blob/desktop-v0.9.14/mac-clap/assets/slink-desktop-playback.mp4?raw=1">Earlier desktop demo with audio</a> · <a href="https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/screen.md#silver-panel-on-mpc">MPC panel</a>
     </td>
   </tr>
   <tr>
