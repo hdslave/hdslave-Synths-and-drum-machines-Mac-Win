@@ -1,75 +1,89 @@
 # hdslave desktop plug-ins
 
-> **Work in progress.**
+Twelve plug-ins for macOS and Windows, plus the Apple Silicon development build of Zilla. Choose a format below, then open the guide for that instrument or effect.
 
-Select a macOS or Windows panel to open its project and see the desktop and MPC interfaces.
+[Installation](#installation) · [Panel gallery](#panel-gallery) · [Build from source](docs/building.md) · [MPC Sample and SP-16](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines)
 
-Annotated desktop control guides are available for [Slink](https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/slink-desktop-control-map.webp) and [Reverie](https://github.com/hdslave/hdslave-Reverie-Synth/blob/main/docs/control-guides/desktop/README.md).
+## Downloads
 
-## Synthesizers
+| Plug-in | macOS | Windows x64 | Controls |
+| --- | --- | --- | --- |
+| [Slink 0.9.31](https://github.com/hdslave/hdslave-Slink-Synth/releases/tag/desktop-v0.9.31) | [CLAP](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/desktop-v0.9.31/Slink-0.9.31-macOS-universal-CLAP.zip) · [VST3](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/desktop-v0.9.31/Slink-0.9.31-macOS-universal-VST3.zip) | [CLAP](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/desktop-v0.9.31/Slink-0.9.31-Windows-x64-CLAP.zip) · [VST3](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/desktop-v0.9.31/Slink-0.9.31-Windows-x64-VST3.zip) | [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/desktop-v0.9.31/mac-clap/README.md) |
+| [Reverie 0.3.17](https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/desktop-v0.3.17) | [CLAP](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.17/Reverie-0.3.17-macOS-universal-CLAP.zip) · [VST3](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.17/Reverie-0.3.17-macOS-universal-VST3.zip) | [CLAP](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.17/Reverie-0.3.17-Windows-x64-CLAP.zip) · [VST3](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.17/Reverie-0.3.17-Windows-x64-VST3.zip) | [Guide](https://github.com/hdslave/hdslave-Reverie-Synth/blob/desktop-v0.3.17/docs/control-guides/desktop/README.md) |
+| [Late Night FM 0.2.4](https://github.com/hdslave/LateNightFM/releases/tag/v0.2.4) | [CLAP + VST3](https://github.com/hdslave/LateNightFM/releases/download/v0.2.4/LateNightFM-0.2.4-macOS-universal.zip) | [CLAP + VST3](https://github.com/hdslave/LateNightFM/releases/download/v0.2.4/LateNightFM-0.2.4-Windows-x64.zip) | [Guide](https://github.com/hdslave/LateNightFM/blob/main/README.md) |
+| [Psychic 0.1.6](https://github.com/hdslave/hdslave-Psychic-Synth/releases/tag/desktop-v0.1.6) | [CLAP](https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/desktop-v0.1.6/Psychic-0.1.6-macOS-universal-CLAP.zip) | [CLAP](https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/desktop-v0.1.6/Psychic-0.1.6-Windows-x64-CLAP.zip) | [Guide](https://github.com/hdslave/hdslave-Psychic-Synth/blob/desktop-v0.1.6/mac-clap/README.md) |
+| [Necronomicon 0.1.8](https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/tag/desktop-v0.1.8) | [CLAP](https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/download/desktop-v0.1.8/Necronomicon-0.1.8-macOS-universal-CLAP.zip) | [CLAP](https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/download/desktop-v0.1.8/Necronomicon-0.1.8-Windows-x64-CLAP.zip) | [Guide](https://github.com/hdslave/hdslave-Necronomicon-Synth/blob/desktop-v0.1.8/mac-clap/README.md) |
+| [Nexus 0.1.11](https://github.com/hdslave/hdslave-Nexus-Synth/releases/tag/desktop-v0.1.11) | [CLAP](https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/desktop-v0.1.11/Nexus-0.1.11-macOS-universal-CLAP.zip) | [CLAP](https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/desktop-v0.1.11/Nexus-0.1.11-Windows-x64-CLAP.zip) | [Guide](https://github.com/hdslave/hdslave-Nexus-Synth/blob/desktop-v0.1.11/mac-clap/README.md) |
+| [Machine 0.1.6](https://github.com/hdslave/hdslave-Machine/releases/tag/desktop-v0.1.6) | [CLAP](https://github.com/hdslave/hdslave-Machine/releases/download/desktop-v0.1.6/Machine-0.1.6-macOS-universal-CLAP.zip) | [CLAP](https://github.com/hdslave/hdslave-Machine/releases/download/desktop-v0.1.6/Machine-0.1.6-Windows-x64-CLAP.zip) | [Guide](https://github.com/hdslave/hdslave-Machine/blob/desktop-v0.1.6/mac-clap/README.md) |
+| [Anvil 0.6.2](https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/desktop-v0.6.2) | [CLAP](https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.2/Anvil-0.6.2-macOS-universal-CLAP.zip) | [CLAP](https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.2/Anvil-0.6.2-Windows-x64-CLAP.zip) | [Guide](https://github.com/hdslave/hdslave-Anvil-Synth/blob/desktop-v0.6.2/mac-clap/README.md) |
+| [Foundry 0.7.3](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/tag/desktop-v0.7.3) | [CLAP](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/desktop-v0.7.3/Foundry-0.7.3-macOS-universal-CLAP.zip) | [CLAP](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/desktop-v0.7.3/Foundry-0.7.3-Windows-x64-CLAP.zip) | [Guide](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/blob/desktop-v0.7.3/mac-clap/README.md) |
+| [MoonBass 0.1.11](https://github.com/hdslave/hdslave-MoonBass-Synth/releases/tag/desktop-v0.1.11) | [CLAP](https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/desktop-v0.1.11/MoonBass-0.1.11-macOS-universal-CLAP.zip) | [CLAP](https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/desktop-v0.1.11/MoonBass-0.1.11-Windows-x64-CLAP.zip) | [Guide](https://github.com/hdslave/hdslave-MoonBass-Synth/blob/desktop-v0.1.11/mac-clap/README.md) |
+| [Mystik 0.2.7](https://github.com/hdslave/hdslave-Mystik-Synth/releases/tag/desktop-v0.2.7) | [CLAP](https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/desktop-v0.2.7/Mystik-0.2.7-macOS-universal-CLAP.zip) | [CLAP](https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/desktop-v0.2.7/Mystik-0.2.7-Windows-x64-CLAP.zip) | [Guide](https://github.com/hdslave/hdslave-Mystik-Synth/blob/desktop-v0.2.7/mac-clap/README.md) |
+| [Cortex Filter 0.4.2](https://github.com/hdslave/hdslave-Cortex-Filter/releases/tag/desktop-v0.4.2) | [CLAP](https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/desktop-v0.4.2/CortexFilter-0.4.2-macOS-universal-CLAP.zip) | [CLAP](https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/desktop-v0.4.2/CortexFilter-0.4.2-Windows-x64-CLAP.zip) | [Guide](https://github.com/hdslave/hdslave-Cortex-Filter/blob/desktop-v0.4.2/mac-clap/README.md) |
+| [Zilla 0.4.7](https://github.com/hdslave/Zilla/releases/tag/desktop-v0.4.7) | [CLAP](https://github.com/hdslave/Zilla/releases/download/desktop-v0.4.7/Zilla-0.4.7-macOS-arm64-CLAP.zip) (Apple Silicon) | — | [Guide](https://github.com/hdslave/Zilla/blob/desktop-v0.4.7/README.md) |
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/hdslave/hdslave-Reverie-Synth"><picture><source media="(max-resolution: 1dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Reverie-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 470px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Reverie-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 400px) and (max-resolution: 3dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Reverie-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 440px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/reverie-desktop-preview-704.webp"><source media="(max-width: 465px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/reverie-desktop-preview-752.webp"><img src="https://raw.githubusercontent.com/hdslave/hdslave-Reverie-Synth/main/mac-clap/assets/desktop-preview.webp" alt="Reverie chord pads, Motion orb and output meter during playback" width="440"></picture><br><strong>Reverie</strong></a><br>
-      <a href="https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.15/Reverie-0.3.15-macOS-universal.zip">macOS 0.3.15 (universal)</a> · <a href="https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.15/Reverie-0.3.15-Windows-x64.zip">Windows 0.3.15 (x64)</a> · <a href="https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/desktop-v0.3.15">Individual CLAP and VST3 downloads</a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/hdslave/hdslave-Slink-Synth"><img src="https://raw.githubusercontent.com/hdslave/hdslave-Slink-Synth/main/docs/slink-desktop-panel.webp" alt="Slink desktop panel with its step editor, two Perform pads and six control banks" width="440"><br><strong>Slink</strong></a><br>
-      <a href="https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.25/Slink-0.9.25-macOS-universal.zip">macOS 0.9.25 (universal)</a> · <a href="https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.25/Slink-0.9.25-Windows-x64.zip">Windows 0.9.25 (x64)</a> · <a href="https://github.com/hdslave/hdslave-Slink-Synth/blob/desktop-v0.9.14/mac-clap/assets/slink-desktop-playback.mp4?raw=1">Earlier desktop demo with audio</a> · <a href="https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/screen.md#silver-panel-on-mpc">MPC panel</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/hdslave/hdslave-Psychic-Synth"><picture><source media="(max-width: 460px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/psychic-desktop-preview-740.webp"><img src="https://raw.githubusercontent.com/hdslave/hdslave-Psychic-Synth/main/mac-clap/assets/desktop-preview.webp" alt="Psychic sequencers and voltage displays during playback" width="440"></picture><br><strong>Psychic</strong></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/hdslave/hdslave-Machine"><img src="https://raw.githubusercontent.com/hdslave/hdslave-Machine/main/mac-clap/assets/desktop-preview.webp" alt="Machine voice controls and oscilloscope during playback" width="440"><br><strong>Machine</strong></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/hdslave/hdslave-Nexus-Synth"><picture><source media="(max-resolution: 1dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Nexus-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 470px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Nexus-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 400px) and (max-resolution: 3dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Nexus-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 440px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/nexus-desktop-preview-704.webp"><source media="(max-resolution: 2dppx), (max-width: 390px) and (max-resolution: 3dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/nexus-desktop-preview-900.webp"><img src="https://raw.githubusercontent.com/hdslave/hdslave-Nexus-Synth/main/mac-clap/assets/desktop-preview.webp" alt="Nexus macro oscillator, envelopes and modulation pages during playback" width="440"></picture><br><strong>Nexus</strong></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/hdslave/hdslave-Necronomicon-Synth"><picture><source media="(max-resolution: 1dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Necronomicon-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 470px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Necronomicon-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 400px) and (max-resolution: 3dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Necronomicon-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 400px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/necronomicon-desktop-loop-628.webp"><source media="(max-width: 440px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/necronomicon-desktop-loop-704.webp"><source media="(max-width: 465px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/necronomicon-desktop-loop-752.webp"><source media="(max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/necronomicon-desktop-loop-920.webp"><img src="https://raw.githubusercontent.com/hdslave/hdslave-Necronomicon-Synth/main/mac-clap/assets/desktop-loop.webp" alt="Necronomicon oscillators, dividers and rhythm wheels during playback" width="440"></picture><br><strong>Necronomicon</strong></a>
-    </td>
-  </tr>
-</table>
+## Installation
 
-## Drums and percussion
+Quit the host and unzip the download. Copy the complete plug-in file or bundle into the folder for your format, then reopen the host and rescan.
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/hdslave/hdslave-Foundry-Drum-Machine"><picture><source media="(max-resolution: 1dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Foundry-Drum-Machine/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 470px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Foundry-Drum-Machine/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 400px) and (max-resolution: 3dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Foundry-Drum-Machine/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 440px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/foundry-desktop-loop-700.webp"><source media="(max-width: 465px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/foundry-desktop-loop-752.webp"><source media="(max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/foundry-desktop-loop-920.webp"><img src="https://raw.githubusercontent.com/hdslave/hdslave-Foundry-Drum-Machine/main/mac-clap/assets/desktop-loop.webp" alt="Foundry drum pads and voice controls during a drum pattern" width="440"></picture><br><strong>Foundry</strong></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/hdslave/hdslave-Anvil-Synth"><picture><source media="(max-width: 400px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/anvil-desktop-preview-628.webp"><img src="https://raw.githubusercontent.com/hdslave/hdslave-Anvil-Synth/main/mac-clap/assets/desktop-preview.webp" alt="Eight-step percussion sequence running in Anvil" width="440"></picture><br><strong>Anvil</strong></a><br>
-      <a href="https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.0/hdslave-Anvil-Desktop-0.6.0-macOS-universal-CLAP.zip">macOS 0.6.0 (universal)</a> · <a href="https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.0/hdslave-Anvil-Desktop-0.6.0-Windows-x64-CLAP.zip">Windows 0.6.0 (x64)</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/hdslave/hdslave-MoonBass-Synth"><picture><source media="(max-resolution: 1dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-MoonBass-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 470px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-MoonBass-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 400px) and (max-resolution: 3dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-MoonBass-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 440px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/moonbass-desktop-loop-700.webp"><source media="(max-width: 465px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/moonbass-desktop-loop-752.webp"><source media="(max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/moonbass-desktop-loop-920.webp"><img src="https://raw.githubusercontent.com/hdslave/hdslave-MoonBass-Synth/main/mac-clap/assets/desktop-loop.webp" alt="MoonBass kick envelope and output during playback" width="440"></picture><br><strong>MoonBass</strong></a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/hdslave/hdslave-Mystik-Synth"><picture><source media="(max-resolution: 1dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Mystik-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 470px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Mystik-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 400px) and (max-resolution: 3dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Mystik-Synth/main/mac-clap/assets/desktop-card.webp"><source media="(max-width: 440px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/mystik-desktop-card-2x-704.webp"><source media="(max-width: 465px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/mystik-desktop-card-2x-752.webp"><source media="(max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Mystik-Synth/main/mac-clap/assets/desktop-card-2x.webp"><img src="https://raw.githubusercontent.com/hdslave/hdslave-Mystik-Synth/main/mac-clap/assets/desktop-loop.webp" alt="Mystik percussion voices and sequencer during playback" width="440"></picture><br><strong>Mystik</strong></a>
-    </td>
-  </tr>
-</table>
+| Platform | CLAP | VST3 |
+| --- | --- | --- |
+| Mac, current user | `~/Library/Audio/Plug-Ins/CLAP` | `~/Library/Audio/Plug-Ins/VST3` |
+| Windows x64 | `%COMMONPROGRAMFILES%\CLAP` | `%COMMONPROGRAMFILES%\VST3` |
 
-## Effects
+The Mac builds support Apple Silicon and Intel, except Zilla. The Mac packages are ad hoc signed. Zilla requires a host that implements the SP-16 screen extension. The eleven suite projects have build scripts here. Late Night FM and Zilla use their own repositories.
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/hdslave/hdslave-Cortex-Filter"><picture><source media="(max-width: 400px) and (max-resolution: 2dppx)" srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/cortex-filter-desktop-loop-628.webp"><source srcset="https://raw.githubusercontent.com/hdslave/hdslave-Synths-and-Drum-Machines/main/docs/previews/retina/cortex-filter-desktop-loop.webp"><img src="https://raw.githubusercontent.com/hdslave/hdslave-Cortex-Filter/main/mac-clap/assets/desktop-loop.webp" alt="Cortex Filter morphing cubes and filter response during playback" width="440"></picture><br><strong>Cortex Filter</strong></a>
-    </td>
-  </tr>
-</table>
+## Panel gallery
 
-[Build the desktop CLAP suite](docs/building.md) · [MPC Sample collection](https://github.com/hdslave/hdslave-MPCSample-Synths-and-Drum-Machines)
+### [Slink](https://github.com/hdslave/hdslave-Slink-Synth)
+
+[![Slink desktop editor](docs/previews/slink.webp)](docs/previews/slink.webp)
+
+### [Reverie](https://github.com/hdslave/hdslave-Reverie-Synth)
+
+[![Reverie desktop editor](docs/previews/reverie.webp)](docs/previews/reverie.webp)
+
+### [Late Night FM](https://github.com/hdslave/LateNightFM)
+
+The release opens on **Tone**. Select an operator to edit its pitch, envelope or velocity response.
+
+[![Late Night FM desktop editor](docs/previews/latenightfm.webp)](docs/previews/latenightfm.webp)
+
+### [Psychic](https://github.com/hdslave/hdslave-Psychic-Synth)
+
+[![Psychic desktop editor](docs/previews/psychic.webp)](docs/previews/psychic.webp)
+
+### [Necronomicon](https://github.com/hdslave/hdslave-Necronomicon-Synth)
+
+[![Necronomicon desktop editor](docs/previews/necronomicon.webp)](docs/previews/necronomicon.webp)
+
+### [Nexus](https://github.com/hdslave/hdslave-Nexus-Synth)
+
+[![Nexus desktop editor](docs/previews/nexus.webp)](docs/previews/nexus.webp)
+
+### [Machine](https://github.com/hdslave/hdslave-Machine)
+
+[![Machine desktop editor](docs/previews/machine.webp)](docs/previews/machine.webp)
+
+### [Anvil](https://github.com/hdslave/hdslave-Anvil-Synth)
+
+[![Anvil desktop editor](docs/previews/anvil.webp)](docs/previews/anvil.webp)
+
+### [Foundry](https://github.com/hdslave/hdslave-Foundry-Drum-Machine)
+
+[![Foundry desktop editor](docs/previews/foundry.webp)](docs/previews/foundry.webp)
+
+### [MoonBass](https://github.com/hdslave/hdslave-MoonBass-Synth)
+
+[![MoonBass desktop editor](docs/previews/moonbass.webp)](docs/previews/moonbass.webp)
+
+### [Mystik](https://github.com/hdslave/hdslave-Mystik-Synth)
+
+[![Mystik desktop editor](docs/previews/mystik.webp)](docs/previews/mystik.webp)
+
+### [Cortex Filter](https://github.com/hdslave/hdslave-Cortex-Filter)
+
+[![Cortex Filter desktop editor](docs/previews/cortex-filter.webp)](docs/previews/cortex-filter.webp)
 
 ## Donate
 
